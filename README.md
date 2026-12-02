@@ -38,7 +38,7 @@ session, ⌘↩ to review its changes. **Next Session That Needs You** (⌃⌥�
 (⌃⌥⌘R) shows only that session's work, not your own edits mixed in. Stage, unstage, read the diff unified or
 split, and commit from the Changes panel. Discarding changes always asks first.
 
-**See the images an agent makes.** When an agent prints the path of a screenshot, ⌘-click it (or press ⌥⌘I for the
+**See the images an agent makes.** When an agent prints the path of a screenshot, click it (or press ⌥⌘I for the
 last one) and it opens in a viewer beside the terminal.
 
 <picture>
@@ -59,13 +59,13 @@ ones that need you first. Click one to go to its tab.
 - **Resume after quit.** A restored tab that ran an agent offers to resume that session.
 - **One worktree per session.** **New AI Session in New Worktree** (⌃⇧⌘T) gives an agent its own git worktree, so
   parallel agents on one repository don't step on each other.
-- **A coordinator tab.** **Send to Coordinator** (⌃⌥⌘H) hands a finished task to one coordinating agent.
+- **One Coordinator for every project.** The Coordinator (⌃⌥⌘A) is one Claude Code session, an orchestrator for
+  your multi-agent work: you tell it the job, it hands tasks to each project's session, follows them and gathers the
+  results. **Send to Coordinator** (⌃⌥⌘H) hands a finished task back to it.
+- **Shift-Return makes a new line** in both Claude Code and Codex.
 - **Jump between turns.** ⌥⌘↑ and ⌥⌘↓ move through a long transcript one agent turn at a time.
 - **Many projects, one app.** The project rail keeps your open projects at hand, each with its own app icon or
   its initials; ⌃⌘P switches between them.
-
-**Next release** (on the way, not in the current download): a plain click opens a printed image path, and
-Shift-Return makes a new line in Codex too.
 
 Kite also has a file tree and a light editor, kept for reading and quick fixes. Kite speaks English and
 Vietnamese.
