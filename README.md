@@ -1,5 +1,7 @@
 # Kite
 
+> **Kite has moved to [guide-vinh/Kite](https://github.com/guide-vinh/Kite)**, now open source (MIT). New releases are published there; this repository is archived. Installed copies update on their own.
+
 [![Latest release](https://img.shields.io/github/v/release/guide-vinh/Kite-releases?label=latest)](https://github.com/guide-vinh/Kite-releases/releases/latest)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-blue)
 
@@ -11,7 +13,7 @@ side by side, see which one needs you, review what each one changed, and commit 
   <img alt="A Kite project window: the changes in the sidebar, a diff of one file, and three agent sessions in the terminal below" src="images/hero-light.png">
 </picture>
 
-This repository holds Kite's published builds and its update feed. The source code is not here.
+This repository holds Kite's builds up to 0.1.7 and the old update feed. The source code and new releases are at [guide-vinh/Kite](https://github.com/guide-vinh/Kite).
 
 ## What Kite does
 
