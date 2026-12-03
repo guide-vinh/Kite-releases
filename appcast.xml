@@ -85,8 +85,8 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure
                 url="https://github.com/guide-vinh/Kite-releases/releases/download/v0.1.7/Kite-0.1.7.zip"
-                sparkle:edSignature="LmKYL0ziUNq5ZiG1m0lafKDvMHMJV51mL/LGDRsbeMQDZxkLOjxczWZp1hYbldJjHM0ltfQj4RcVUJOY+cmRAg=="
-                length="18348926"
+                sparkle:edSignature="EFw0YW5hxiw37FosyDlMd3Zqqk9varYrwOb6dE7mfBXbCYd8IEIsaFCqPPLMS/AucEQVCeB8UbZwg4lfgHpHBg=="
+                length="18265676"
                 type="application/octet-stream" />
         </item>
     </channel>
